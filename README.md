@@ -38,8 +38,8 @@ ros2 launch raven_description display.launch.py \
 
 In another terminal, run `raven_joint_state_bridge` from `RAVEN_control`.
 Start the desired RAVEN control application in a third terminal. The bridge
-observes Type 2 feedback independently, so the control application does not
-depend on ROS 2.
+observes Type 17 position responses before motor enable and Type 2 operation
+feedback after enable, so the control application does not depend on ROS 2.
 
 Only one process may publish `/joint_states` at a time. Do not run the manual
 GUI, simulation demo publisher, and hardware bridge together.

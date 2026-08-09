@@ -1,5 +1,9 @@
 # RAVEN_sim
 
+<p align="center">
+  <img src="images/RAVEN on RViz2.png" alt="RAVEN Rviz2" width="90%">
+</p>
+
 This ROS 2 workspace visualizes the RAVEN URDF in RViz. It is a visualization
 and digital mirror, not a physics simulation or a motor controller.
 
